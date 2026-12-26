@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vori"
+dynamic = ["version"]
+description = "VORI crypto payments for Python servers: create and look up payments, and check webhooks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["vori", "crypto", "payments", "usdt", "bitcoin", "checkout", "webhook"]
+
+[project.urls]
+Documentation = "https://docs.vorihq.com"
+Source = "https://github.com/Vori-hq/vori-python"
+
+[tool.setuptools]
+packages = ["vori"]
+
+[tool.setuptools.package-data]
+vori = ["py.typed"]
+
+[tool.setuptools.dynamic]
+version = { attr = "vori.__version__" }
