@@ -18,7 +18,7 @@ from decimal import Decimal
 from typing import Any, List, Optional, TypedDict, Union
 from urllib.parse import urlencode, urlsplit
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["Vori", "verify_webhook", "parse_webhook", "ASSETS", "Payment", "Event", "VoriError", "NetworkError", "ApiError",
            "InvalidRequestError", "AuthenticationError", "ForbiddenError", "NotFoundError", "ConflictError", "RateLimitError",
            "ServerError", "WebhookError"]
