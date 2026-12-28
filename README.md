@@ -7,8 +7,10 @@ Python 3.9 or newer. No other packages.
 ## Install
 
 ```bash
-pip install vori
+pip install https://github.com/Vori-hq/vori-python/archive/refs/tags/v0.1.0.zip
 ```
+
+Install it only from this repository. VORI isn't on PyPI yet, so a package called `vori` there isn't ours.
 
 ## Create a payment
 
